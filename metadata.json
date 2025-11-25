@@ -1,0 +1,5 @@
+{
+  "name": "AI Jodohmu",
+  "description": "A fun AI-powered application that finds your compatible soulmate based on your birthdate and personality description using Gemini.",
+  "requestFramePermissions": []
+}
